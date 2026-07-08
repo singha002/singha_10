@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastel Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<div class="container">
+
+    <div class="login-box" id="loginBox">
+
+        <h1>Login</h1>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Username"
+            autocomplete="off"
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password"
+        >
+
+        <button onclick="login()">
+            LOGIN
+        </button>
+
+        <p id="error"></p>
+
+    </div>
+
+    <div class="welcome hidden" id="welcome">
+
+        <h1>สวัสดี</h1>
+
+        <h2>นายสิงหา คงบุญ</h2>
+
+        <h3>เลขที่ 10</h3>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
